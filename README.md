@@ -15,6 +15,7 @@ I work primarily with **Python and JavaScript**, exploring AI models, developer 
 | 🧠 **dgAI** | An AI ecosystem focused on accessible AI and model development. |
 | 📓 **DG Notebook** | An AI-powered notebook with BYOP support. |
 | 🛠️ **OpenSkills** | An open-source collection of AI agent skills. |
+
 and a lot more
 
 ---
